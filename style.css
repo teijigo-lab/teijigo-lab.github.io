@@ -1,0 +1,18 @@
+/* TLワークス 会社紹介ページ。外部のフォント・スクリプト・解析タグは読み込まない（利用者の情報を集めないため） */
+:root { --fg:#222; --muted:#666; --line:#e3e3e3; --accent:#6a3fc4; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", sans-serif;
+       color:var(--fg); line-height:1.8; background:#fff; }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 40px; }
+h1 { font-size: 1.8rem; margin: 0; }
+h2 { font-size: 1.2rem; border-left: 4px solid var(--accent); padding-left: 10px; margin-top: 2.4em; }
+h3 { font-size: 1.05rem; margin-bottom: .2em; }
+.lead { color: var(--muted); margin-top: .3em; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: left; vertical-align: top; }
+th { width: 9em; color: var(--muted); font-weight: normal; }
+a { color: var(--accent); }
+.en { color: var(--muted); font-size: .9rem; }
+footer { color: var(--muted); font-size: .85rem; padding: 40px 20px; border-top: 1px solid var(--line); margin-top: 60px; }
+.todo { background: #fff3cd; padding: 0 4px; }
